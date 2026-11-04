@@ -7,3 +7,5 @@ for i in range(n+1):
  total+=i
 
 print (total)
+
+# For LOOP is applicable and is suitable to use in the program .....

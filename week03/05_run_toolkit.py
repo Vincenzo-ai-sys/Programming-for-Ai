@@ -1,7 +1,6 @@
 from student_toolkit import parse_marks, generate_summary, save_report
 
 
-
 name = input("Enter student name: ")
 marks_text = input("Enter marks separated by commas: ")
 

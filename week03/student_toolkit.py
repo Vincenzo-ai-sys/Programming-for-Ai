@@ -2,7 +2,12 @@ from student_utils import calculate_average, calculate_grade
 
 
 def parse_marks(text):
-    """Convert comma-separated text into a validated list of marks."""
+    """Convert comma-separated text into a validated list of marks.
+    args:
+        text (str): Comma-separated marks as a string.
+    returns:
+        list: A list of validated marks.
+    """
     if not text.strip():
         raise ValueError("Enter at least one mark.")
 
@@ -24,7 +29,13 @@ def parse_marks(text):
 
 
 def generate_summary(name, marks):
-    """Return a multi-line student report."""
+    """Return a multi-line student report.
+    args:
+        name (str): The student's name.
+        marks (list): A list of the student's marks.
+    returns:
+        str: A multi-line student report.
+    """
     average = calculate_average(marks)
     grade = calculate_grade(average)
 
@@ -36,6 +47,12 @@ def generate_summary(name, marks):
 
 
 def save_report(filename, report):
-    """Write the report to a UTF-8 text file."""
+    """Write the report to a UTF-8 text file.
+    args:
+        filename (str): The name of the file to save the report.
+        report (str): The report content to write to the file.
+    returns:
+        None
+    """
     with open(filename, "w", encoding="utf-8") as file:
         file.write(report)

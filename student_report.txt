@@ -1,0 +1,4 @@
+Student Name: salman
+Marks: [78.0, 92.0]
+Average: 85.00
+Grade: A
